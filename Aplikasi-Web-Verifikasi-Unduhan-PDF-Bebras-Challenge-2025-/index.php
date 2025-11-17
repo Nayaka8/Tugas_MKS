@@ -10,9 +10,11 @@
 
 <h1>Daftar Peserta Bebras Challenge 2025</h1>
 
+
 <div class="school-list">
 <?php
 // Baca file JSON
+// Muhammad Nayaka Putra
 $json_file = __DIR__ . '/../data_sekolah.json';
 
 $json_data = file_get_contents($json_file);
